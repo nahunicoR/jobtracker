@@ -16,7 +16,7 @@ El desarrollo se va realizando a medida que también busco trabajo IT y lo uso p
 - **Infrastructure:** EF Core, el acceso a SQL Server y los servicios externos como *Telegram*.
 - **Application:** Servicios que coordinan los casos de uso, por ejemplo: Registrar una postulación, seguimiento de postulación y demás.
 - **Api:** Expone los endpoints de la aplicación.
-- **Tests:** Tests automatizados con xUnix.
+- **Tests:** Tests automatizados con xUnit.
 
 
 ## Estado del Desarrollo
